@@ -1,6 +1,8 @@
-# Denmar C. Espesan — Fisheries Portfolio
+# Denmar C. Espestan — Fisheries Portfolio
 
 A fast, dependency-free portfolio for **Denmar C. Espestan**, a licensed fisheries professional and BS Fisheries graduate from Himamaylan City, Negros Occidental. The design uses an editorial "field journal" layout — a warm-paper/sea palette, a fixed left-side rail on desktop, a deep-water hero with a circular seal stamp, and hairline ledger sections that avoid the patterns found in the existing `portfolio/` site.
+
+**Live site:** <https://denmar-portfolio.vercel.app/>
 
 The site lives in its own folder (`denmar-portfolio/`) and does not touch the existing `portfolio/` project at the repository root.
 
